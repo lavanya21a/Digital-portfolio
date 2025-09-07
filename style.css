@@ -1,0 +1,293 @@
+/* Reset */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: "Poppins", sans-serif;
+
+}
+
+body {
+
+  background: #f8f9fa;
+
+  color: #333;
+
+}
+
+/* Header */
+
+header {
+
+  background: #2c3e50;
+
+  color: white;
+
+  padding: 15px 50px;
+
+  text-align: center;
+
+  position: sticky;
+
+  top: 0;
+
+  z-index: 10;
+
+}
+
+header h1 {
+
+  font-size: 2rem;
+
+}
+
+nav {
+
+  margin-top: 10px;
+
+}
+
+nav a {
+
+  color: white;
+
+  margin: 0 15px;
+
+  text-decoration: none;
+
+  font-weight: 500;
+
+}
+
+nav a:hover {
+
+  color: #f39c12;
+
+}
+
+/* Hero */
+
+.hero {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 50px;
+
+  background: linear-gradient(to right, #3498db, #9b59b6);
+
+  color: white;
+
+  text-align: center;
+
+}
+
+.hero img {
+
+  width: 180px;
+
+  height: 180px;
+
+  border-radius: 50%;
+
+  margin-right: 30px;
+
+  border: 5px solid white;
+
+}
+
+.hero h2 {
+
+  font-size: 2.5rem;
+
+}
+
+.hero p {
+
+  margin-top: 10px;
+
+  font-size: 1.2rem;
+
+}
+
+/* Sections */
+
+.about, .education, .projects, .skills, .contact {
+
+  padding: 50px;
+
+  text-align: center;
+
+}
+
+.about h2, .education h2, .projects h2, .skills h2, .contact h2 {
+
+  margin-bottom: 20px;
+
+  font-size: 2rem;
+
+  color: #2c3e50;
+
+}
+
+.about p, .education ul, .skills ul {
+
+  max-width: 700px;
+
+  margin: auto;
+
+  line-height: 1.6;
+
+}
+
+/* Education */
+
+.education ul {
+
+  list-style: none;
+
+}
+
+.education li {
+
+  margin: 10px 0;
+
+  font-size: 1.1rem;
+
+}
+
+/* Projects */
+
+.project-grid {
+
+  display: grid;
+
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+  gap: 20px;
+
+  margin-top: 20px;
+
+}
+
+.project {
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+
+  transition: transform 0.3s ease;
+
+}
+
+.project:hover {
+
+  transform: translateY(-5px);
+
+}
+
+.project h3 {
+
+  margin-bottom: 10px;
+
+  color: #3498db;
+
+}
+
+/* Skills */
+
+.skills ul {
+
+  list-style: none;
+
+}
+
+.skills li {
+
+  background: #ecf0f1;
+
+  padding: 10px;
+
+  margin: 5px;
+
+  display: inline-block;
+
+  border-radius: 5px;
+
+}
+
+/* Contact */
+
+.contact form {
+
+  max-width: 500px;
+
+  margin: auto;
+
+  display: flex;
+
+  flex-direction: column;
+
+}
+
+.contact input, .contact textarea {
+
+  margin-bottom: 15px;
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+}
+
+.contact button {
+
+  padding: 10px;
+
+  background: #3498db;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+.contact button:hover {
+
+  background: #2980b9;
+
+}
+
+/* Footer */
+
+footer {
+
+  background: #2c3e50;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 20px;
+
+  margin-top: 20px;
+
+}
